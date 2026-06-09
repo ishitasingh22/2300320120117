@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+stage1/node_modules/
+stage1/.next/
+
+stage2/node_modules/
+stage2/.next/
+*.mp4
